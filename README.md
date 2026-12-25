@@ -1,5 +1,7 @@
 # EOCoaching
 
+![CI](https://github.com/EmreOuzouns/EOCoaching/actions/workflows/ci.yml/badge.svg)
+
 Personal fitness, nutrition, and daily routine tracking app using the Google Gemini API. I built it to keep workout logs (with RIR-based progressive overload), calorie/macro tracking, meal photo estimation, sleep/recovery check-ins, and an AI chat helper in one place.
 
 Runs as a local Python + SQLite web app, an installable PWA, or a standalone offline file.
@@ -53,13 +55,14 @@ Replies using your current profile, targets, calories, sleep, and workout state.
 - `index.html`, `style.css`: Main single-page UI.
 - `download.html`: Download page served at `/indir`.
 - `sw.js`, `manifest.json`: PWA service worker and manifest.
-- `downloads/`: Packaged Windows executable and platform archives.
 - `screenshots/`: UI previews.
+
+Packaged binaries (`EOcoachingWindows.exe`, platform `.zip` archives, and `EOcoachingPortable.html`) are published on [GitHub Releases](https://github.com/EmreOuzouns/EOCoaching/releases/latest) instead of being committed to the git tree.
 
 ## Running locally
 
 ### Standalone
-Download `EOcoachingWindows.exe` (or the `.zip` archive for your OS) from `downloads/` or `/indir` and open it directly. Data is saved locally in browser/app storage.
+Download `EOcoachingWindows.exe` (or the `.zip` archive for your OS) from [GitHub Releases](https://github.com/EmreOuzouns/EOCoaching/releases/latest) or `/indir` and open it directly. Data is saved locally in browser/app storage.
 
 ### Local Python server
 ```bash
