@@ -6,8 +6,6 @@ Personal fitness, nutrition, and daily routine tracking app using the Google Gem
 
 Runs as a local Python + SQLite web app, an installable PWA, or a standalone offline file.
 
-Live instance: [https://eocoaching-production.up.railway.app](https://eocoaching-production.up.railway.app)
-
 ## API key handling
 
 Users supply their own Google Gemini API key during setup.
