@@ -1,3 +1,5 @@
+[English](README.md) | [Türkçe](README.tr.md)
+
 # EOCoaching
 
 ![CI](https://github.com/EmreOuzouns/EOCoaching/actions/workflows/ci.yml/badge.svg)
