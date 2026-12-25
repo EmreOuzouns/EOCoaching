@@ -27,12 +27,12 @@ Chronological task list. Tasks can be added manually, loaded from defaults, or g
 ![Daily Routine](screenshots/routine.png)
 
 ### Workout and progressive overload
-Logs exercises, sets, reps, weights, and RIR. The overload panel compares past sessions to suggest target weights and reps. Includes a live workout mode with rest timers.
+Logs exercises, sets, reps, weights, and RIR. Compares past sessions to suggest target weights and reps, with a live workout timer mode.
 
 ![Workout Tracker](screenshots/workout.png)
 
 ### Nutrition and hydration
-Supports natural-language meal parsing (for example "100g oats, 3 eggs"), meal photo estimation with Gemini Vision, manual entry, favorites, and copying yesterday's meals.
+Logs meals via natural-language parsing (for example "100g oats, 3 eggs"), meal photo estimation through Gemini Vision, or manual entry. Includes favorites and one-click copying from the previous day.
 
 ![Nutrition Logger](screenshots/nutrition.png)
 
